@@ -37,17 +37,18 @@ O esquema foi projetado no **Arrows.app** e validado diretamente no **Neo4j** vi
 ---
 
 ## 3. Estrutura do Repositório
-
-```text
-neo4j-streaming-grafo/
+Desafio_Neo4j01/
 ├── README.md
-├── diagrama/
-│   ├── modelo-streaming.png
-│   └── diagrama-streaming.json
-├── cypher/
-│   ├── 01_carga_dados.cypher
-│   └── 02_consultas_negocio.cypher
-└── evidencias/
-    ├── schema-neo4j.png
-    ├── recomendacao_genero.png
-    └── recomendacao_ator.png
+├── Diagrama.png
+├── streaming.cypher
+├── Consultas/
+│   ├── consultas_negocio.cypher
+│   ├── consulta_recomendacao_Alice.cypher
+│   ├── consulta_ficcao_cientifica.cypher
+│   ├── consulta_recomendacao_Ator.cypher
+│   └── consulta_atores_filme.cypher
+└── Evidencias/
+    ├── visualisation_alice.png
+    ├── visualisation_genero.png
+    ├── visualisation_recomendar_ator.png
+    └── visualisation_atores_filmes.png
